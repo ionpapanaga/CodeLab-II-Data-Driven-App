@@ -1,0 +1,13 @@
+# Private or generated at run time
+bin/data/api_key.txt
+bin/data/saved_rates.json
+
+# Build output
+obj/
+bin/CurrencyConverter
+bin/*.app
+bin/*_debug
+xcuserdata/
+DerivedData/
+build/
+.DS_Store
